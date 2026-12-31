@@ -1,1 +1,22 @@
 gitの練習をします
+
+gitをインストールする
+gitbashを開く
+
+初期設定
+ 
+ git config --global user.name "github user name"
+ git config --global user.email github@example.com
+
+gitバージョン管理を開始する
+ git管理を行うフォルダに移動する
+ git -init
+ 
+
+
+ステージングエリアへ追加
+ git add filename
+
+リポジトリにメッセージをつけてcommit
+ git commit
+ 
