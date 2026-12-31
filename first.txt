@@ -1,26 +1,52 @@
-gitの練習をします
-
 gitをインストールする
+
 gitbashを開く
 
-初期設定
+gitの初期設定を行う
  
  git config --global user.name "github user name"
  git config --global user.email github@example.com
 
 gitバージョン管理を開始する
+
  git管理を行うフォルダに移動する
- git -init
+
+ # 既存のGitHubリポジトリを自分のPCにコピー（ダウンロード）する場合
+ git clone git@github.com:ユーザー名/リポジトリ名.git
+
+ # 新規ファイルをgitで管理する場合
+ git init
  
-
-
-ステージングエリアへ追加
- git add filename
-
-リポジトリにメッセージをつけてcommit
- git commit
- git commit -v
+ ファイルを編集する
  
+ ファイルをステージングリポジトリエリアへ追加
+  git add 個別ファイル名
+  
+ ファイルを削除しステージングリポジトリに反映する
+  git rm 個別ファイル名
+
+ すべてのファイルをステージングリポジトリエリアへ追加
+  git add . 
+
+ ローカルリポジトリにメッセージをつけてcommit
+  git commit
+  git commit -v ※差分を表示する
+  git commit -m "message"
+  
+ リモートリポジトリにプッシュする
+
+gitリポジトリの現在の状況を確認する（最新のgit commitからの差分を確認する）
+ git status
+  赤色のファイル：git add前
+  緑色のファイル：git add後
+  
 変更履歴を確認
  git log
+ git log --oneline ※コメントメッセージのみ表示
+ git log -p ※差分表示
+ git log -n 3 ※直近3回分の変更履歴のみ表示
+
+変更差分を確認（ローカルとステージングリポジトリとの差分）
+ git diff ※ローカルとステージングとの差分
+ git diff head ※ステージングリポジトリとローカルリポジトリとの差分
  
