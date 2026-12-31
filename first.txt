@@ -19,4 +19,8 @@ gitバージョン管理を開始する
 
 リポジトリにメッセージをつけてcommit
  git commit
+ git commit -v
+ 
+変更履歴を確認
+ git log
  
